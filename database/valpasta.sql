@@ -1,7 +1,3 @@
--- =========================================================
--- ValPasta - Sistema de Gestão de Manutenção (SGM)
--- MySQL 8+
--- =========================================================
 CREATE DATABASE IF NOT EXISTS valpasta CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE valpasta;
 SET NAMES utf8mb4;
